@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/touchstone instead.
 module github.com/xmidt-org/touchstone
 
 go 1.26.0

@@ -1,9 +1,12 @@
 # touchstone
 
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/touchstone](https://github.com/rdkcentral/touchstone).
+> Please open issues and pull requests there.
+
 Touchstone is an integration between [go.uber.org/fx](https://pkg.go.dev/go.uber.org/fx) and [prometheus](https://prometheus.io/).
 
-[![Build Status](https://github.com/xmidt-org/touchstone/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/touchstone/actions/workflows/ci.yml)
-[![codecov.io](http://codecov.io/github/xmidt-org/touchstone/coverage.svg?branch=main)](http://codecov.io/github/xmidt-org/touchstone?branch=main)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/touchstone/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/touchstone.svg)](https://github.com/xmidt-org/touchstone/releases)
 [![GoDoc](https://pkg.go.dev/badge/github.com/xmidt-org/touchstone)](https://pkg.go.dev/github.com/xmidt-org/touchstone)
